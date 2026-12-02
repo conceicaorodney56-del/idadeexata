@@ -132,7 +132,7 @@ function App() {
     }
   };
 
-  const ageA = a ? ageAt(a, now) : null;
+  const ageA = a && mode !== 'dates' ? ageAt(a, now) : null;
   const ageB = b && mode === 'compare' ? ageAt(b, now) : null;
   const daysA = a ? totalDays(a, now) : 0;
   const daysB = b && mode === 'compare' ? totalDays(b, now) : 0;
